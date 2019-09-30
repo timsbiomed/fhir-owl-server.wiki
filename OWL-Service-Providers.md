@@ -1,0 +1,6 @@
+## In-memory OWL service provider
+
+As a proof of concept, we first implemented an in-memory OWL service provider and tested it with the [STATO ontology](http://stato-ontology.org/). The STATO ontology is relatively small (888 terms in version RC1.4). However, while loading the ontology from a PURL (http://purl.obolibrary.org/obo/stato.owl) takes less than 2s, the transformation of the OWLOntology object to CodeSystem with OWLAPI takes more than 20s. (Tested on a 32G RAM, 16-core Mac Notebook Pro). 
+
+
+
