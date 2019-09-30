@@ -11,5 +11,5 @@ It appears that ontologies such as STATO deliberately intend to defeat the OWL i
 | IAO_0000115 | concept.definition | | |
 | IAO_0000117 | NONE | "Philippe Rocca-Serra"@en | term editor | |
 | IAO_0000118 | concept.display | "dispersion matrix"@en, "variance-covariance matrix"@en | alternative term | Note that this is recorded as STATO_0000032, a *child* of IAO_0000118 |
-| STATO_000041 | property.code["R_Command"] | "ad.test(x) function, where x is a numeric vector" | R command | |
+| STATO_0000041 | property.code["R_Command"] | "ad.test(x) function, where x is a numeric vector" | R command | |
 | rdfs:subClassOf | property.code["parent"] | valueCoding(system=NOTE1, code=NOTE2, display=rdfs:label(object)) | | IAO_0000412 | concept.property["imported"] | obi:obo.owl | |
