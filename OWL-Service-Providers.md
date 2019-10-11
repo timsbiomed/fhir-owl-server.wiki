@@ -10,5 +10,5 @@ Another limitation of the in-memory approach is that when there're multiple onto
 
 GraphDB is a triple store with advanced features such as reasoning, full-text indexing, and visualization. Ontologies can be imported as RDF triples. GraphDB provides a free version with performance limitations for high-demand systems. For testing purposes even with a large dataset, it's a good choice. 
 
-
+## Neo4J
 
