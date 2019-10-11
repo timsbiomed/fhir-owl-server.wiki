@@ -4,5 +4,11 @@ As a proof of concept, we first implemented an in-memory OWL service provider an
 
 The STATO ontology is relatively small (888 terms in version RC1.4). However, while loading the ontology from a PURL (http://purl.obolibrary.org/obo/stato.owl) takes less than 2s, the transformation of the OWLOntology object to CodeSystem with OWLAPI takes more than 20s. (Tested on a 32G RAM, 16-core Mac Notebook Pro). 
 
+Another limitation of the in-memory approach is that when there're multiple ontologies, each ontology has to be loaded separately into an OWLOntology object. This makes it very hard to explore cross different ontologies or constructs a bigger graph with multiple ontologies. 
+
+## Ontotext GraphDB
+
+GraphDB is a triple store with advanced features such as reasoning, full-text indexing, and visualization. Ontologies can be imported as RDF triples. GraphDB provides a free version with performance limitations for high-demand systems. For testing purposes even with a large dataset, it's a good choice. 
+
 
 
